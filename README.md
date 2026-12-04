@@ -162,5 +162,5 @@ E-commerce **test automation framework** with 50+ automated test cases using the
 
 <!-- ============ FOOTER ============ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:38BDF8&height=120&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:C4B5FD&height=120&section=footer" width="100%" alt="Footer" />
 </div>
