@@ -1,6 +1,6 @@
 <!-- ============ BANNER ============ -->
 <div align="center">
-  <img src="banner_bw.jpg" width="100%" alt="Finally you found me" />
+  <img src="banner_bw.png" width="100%" alt="Finally you found me" />
 </div>
 
 <!-- ============ TITLE ============ -->
