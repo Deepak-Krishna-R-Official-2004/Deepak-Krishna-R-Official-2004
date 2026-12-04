@@ -1,10 +1,6 @@
-<!-- ============ BANNER (light / dark) ============ -->
+<!-- ============ BANNER ============ -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,19,24&height=220&section=header&text=Deepak%20Krishna%20R&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Tester%20%7C%20QA%20Engineer&descSize=20&descAlignY=60">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,19,24&height=220&section=header&text=Deepak%20Krishna%20R&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Tester%20%7C%20QA%20Engineer&descSize=20&descAlignY=60">
-    <img alt="Banner" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,19,24&height=220&section=header&text=Deepak%20Krishna%20R&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Tester%20%7C%20QA%20Engineer&descSize=20&descAlignY=60" width="100%">
-  </picture>
+  <img src="banner.jpg" width="100%" alt="Finally you found me" />
 </div>
 
 <!-- ============ TITLE ============ -->
@@ -13,7 +9,7 @@
 <!-- ============ TYPING ANIMATION ============ -->
 <div align="center">
   <a href="https://github.com/Deepak-Krishna-R-Official-2004">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&lines=Software+Tester+%7C+QA+Engineer;Manual+%26+Automation+Testing;Selenium+%E2%80%A2+Java+%E2%80%A2+TestNG+%E2%80%A2+Postman;Finding+bugs+before+users+do+%F0%9F%90%9E" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Software+Tester+%7C+QA+Engineer;Manual+%26+Automation+Testing;Selenium+%E2%80%A2+Java+%E2%80%A2+TestNG+%E2%80%A2+Postman;Finding+bugs+before+users+do+%F0%9F%90%9E" alt="Typing animation" />
   </a>
 </div>
 
@@ -21,9 +17,9 @@
 
 <!-- ============ BADGES ============ -->
 <div align="center">
-  <img src="https://img.shields.io/github/followers/Deepak-Krishna-R-Official-2004?style=for-the-badge&color=FF69B4&labelColor=1a1a1a&logo=github&logoColor=white" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/Deepak-Krishna-R-Official-2004/restful-booker-api-testing?style=for-the-badge&color=EF93C4&labelColor=1a1a1a&label=API%20PROJECT%20STARS" alt="Stars" />
-  <img src="https://komarev.com/ghpvc/?username=Deepak-Krishna-R-Official-2004&style=for-the-badge&color=F8BBD0&labelColor=1a1a1a&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Deepak-Krishna-R-Official-2004?style=for-the-badge&color=8B5CF6&labelColor=1a1a1a&logo=github&logoColor=white" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Deepak-Krishna-R-Official-2004/restful-booker-api-testing?style=for-the-badge&color=A78BFA&labelColor=1a1a1a&label=API%20PROJECT%20STARS" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=Deepak-Krishna-R-Official-2004&style=for-the-badge&color=C4B5FD&labelColor=1a1a1a&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
 
 <br>
@@ -59,6 +55,23 @@
     </td>
   </tr>
 </table>
+
+<br>
+
+---
+
+<!-- ============ WHY TESTING ============ -->
+<h2 align="center">💡 Why I Moved into Software Testing</h2>
+
+<div align="center">
+
+> *I started in commerce, where accuracy and attention to detail matter, and later worked as a freelance 3D motion designer.*
+>
+> *I wanted a career where my skills keep growing, and software testing stood out: it rewards curiosity, patience and the habit of asking **"what if this breaks?"***
+>
+> *So I trained properly, built real projects, and now I enjoy finding the bugs that others miss.*
+
+</div>
 
 <br>
 
@@ -122,59 +135,18 @@ E-commerce **test automation framework** with 50+ automated test cases using the
 
 ---
 
-<!-- ============ GITHUB STATS ============ -->
-<h2 align="center">📊 GitHub Stats</h2>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Deepak-Krishna-R-Official-2004&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=F8BBD0&currStreakNum=FF69B4&sideNums=FF69B4&dates=F8BBD0&stroke=EF93C4" alt="GitHub streak" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Deepak-Krishna-R-Official-2004&bg_color=0D1117&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=EF93C4&hide_border=true&title_color=FF69B4" alt="Contribution activity graph" width="95%" />
-</div>
-
-<br>
-
----
-
-<!-- ============ CONTRIBUTION SNAKE ============ -->
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<!--
-  TO TURN THE SNAKE ON:
-  1. In this profile repo create the file:  .github/workflows/snake.yml
-  2. Paste the workflow from the snake.yml file I gave you, commit it
-  3. Go to the Actions tab, open "Generate Snake", click "Run workflow"
-  4. When it finishes, remove the comment start line and the comment end line
-     around the block below, so the snake shows up.
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deepak-Krishna-R-Official-2004/Deepak-Krishna-R-Official-2004/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Deepak-Krishna-R-Official-2004/Deepak-Krishna-R-Official-2004/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Deepak-Krishna-R-Official-2004/Deepak-Krishna-R-Official-2004/output/github-snake.svg" />
-  </picture>
-</div>
--->
-
-<br>
-
----
-
 <!-- ============ CONNECT ============ -->
 <h2 align="center">🤝 Let's Connect</h2>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/deepak-krishna-r2004">
-    <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:deepakkrishna1409@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-A78BFA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/Deepak-Krishna-R-Official-2004">
-    <img src="https://img.shields.io/badge/GitHub-F8BBD0?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-C4B5FD?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" />
   </a>
 </div>
 
@@ -190,5 +162,5 @@ E-commerce **test automation framework** with 50+ automated test cases using the
 
 <!-- ============ FOOTER ============ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,19,24&height=120&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:38BDF8&height=120&section=footer" width="100%" alt="Footer" />
 </div>
