@@ -17,8 +17,6 @@
 
 <!-- ============ BADGES ============ -->
 <div align="center">
-  <img src="https://img.shields.io/github/followers/Deepak-Krishna-R-Official-2004?style=for-the-badge&color=8B5CF6&labelColor=1a1a1a&logo=github&logoColor=white" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/Deepak-Krishna-R-Official-2004/restful-booker-api-testing?style=for-the-badge&color=A78BFA&labelColor=1a1a1a&label=API%20PROJECT%20STARS" alt="Stars" />
   <img src="https://komarev.com/ghpvc/?username=Deepak-Krishna-R-Official-2004&style=for-the-badge&color=C4B5FD&labelColor=1a1a1a&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
 
@@ -35,13 +33,13 @@
 
 🎓 **B.Com graduate (2025)** who moved from commerce into software testing
 
-🧪 Completed a **software testing course** covering manual and automation testing
+🧪 Completed a **4-month software testing course at SLA Institute** covering manual and automation testing
 
-🔭 **Currently building:** an API testing portfolio, and learning **Playwright**
+🔭 **Currently learning:** **Playwright**
 
-🤖 **Kartly:** an e-commerce test automation framework with **50+ automated test cases** (Selenium, Java, TestNG, POM)
+🤖 **Kartly:** an e-commerce test automation framework with **125 automated test methods** (Selenium, Java, TestNG, POM)
 
-📋 **NexusOS:** **100+ manual test cases** documented in Excel
+📋 **NexusOS:** **510 manual test cases executed** and **51 defects** logged, with root-cause analysis
 
 🎬 **Fun fact:** I worked as a freelance 3D motion designer before moving into QA
 
@@ -82,20 +80,29 @@
 
 <table align="center" width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
+
+### 📋 [NexusOS](https://github.com/Deepak-Krishna-R-Official-2004/NexusOS-Manual-Testing-Project)
+
+Full **manual QA cycle** on a live web app: SRS, test plan, **510 executed test cases**, **51 defects**, traceability matrix and a root-cause analysis.
+
+`Manual Testing` `Excel` `RTM` `BVA`
+
+</td>
+    <td width="33%" valign="top">
 
 ### 🧪 [Restful-Booker API Testing](https://github.com/Deepak-Krishna-R-Official-2004/restful-booker-api-testing)
 
-API testing with **Postman and Newman**: 30 test cases, automated assertions, an HTML report and **4 documented bugs** with evidence.
+API testing with **Postman and Newman**: 30 test cases, automated assertions, an HTML report, **4 documented bugs** with evidence, and runs on **GitHub Actions**.
 
-`Postman` `Newman` `JavaScript` `Excel`
+`Postman` `Newman` `JavaScript` `CI`
 
 </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
 
 ### 🛒 [Kartly](https://github.com/Deepak-Krishna-R-Official-2004/Automation-Testing-Project)
 
-E-commerce **test automation framework** with 50+ automated test cases using the Page Object Model.
+E-commerce **test automation framework** with **125 automated test methods**, Page Object Model, data-driven tests and ExtentReports.
 
 `Selenium` `Java` `TestNG` `Maven`
 
@@ -123,8 +130,8 @@ E-commerce **test automation framework** with 50+ automated test cases using the
 | 🧰 Area | Tools |
 | :---: | :--- |
 | **Automation Testing** | Selenium WebDriver, Java, TestNG, Maven, Page Object Model |
-| **API Testing** | Postman, Newman |
-| **Manual Testing** | Test case design, bug reporting, Excel test documentation |
+| **API Testing** | Postman, Newman, GitHub Actions |
+| **Manual Testing** | Test planning, test case design (BVA, equivalence partitioning), bug reporting, traceability matrix |
 | **Database** | MySQL |
 | **Tools and Process** | Jira, Git, GitHub, Agile and Scrum basics |
 | **Learning now** | Playwright |
